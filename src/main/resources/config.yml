@@ -1,0 +1,165 @@
+# ==========================================
+#       GENCASH CORE 2.0 - KONFIGURACJA
+# ==========================================
+
+settings:
+  starting-cash: 100.0
+  starting-pln: 0.0
+  island-spacing: 500
+  island-base-radius: 25
+  island-max-radius: 75
+  scoreboard-title: "&6&lGENCASH &8| &fSEZON 1"
+  resource-pack-url: ""
+  resource-pack-sha1: ""
+  resource-pack-prompt: "&eZaakceptuj autorski TexturePack GenCash (ikony portfela, monet i motyk)!"
+
+# Rangi i ich uprawnienia (wbudowany system uprawnień + prefixy czatu/tab)
+ranks:
+  gracz:
+    prefix: "&7[Gracz] &f"
+    price-pln: 0.0
+    max-gens: 10
+    multiplier: 1.0
+    hoe-size: 1
+    permissions:
+      - "gencash.use"
+  vip:
+    prefix: "&e&lVIP &f"
+    price-pln: 10.0
+    max-gens: 20
+    multiplier: 1.25
+    hoe-size: 3
+    permissions:
+      - "gencash.use"
+      - "gencash.rank.vip"
+      - "gencash.fly.island"
+  svip:
+    prefix: "&6&lSVIP &f"
+    price-pln: 25.0
+    max-gens: 35
+    multiplier: 1.5
+    hoe-size: 5
+    permissions:
+      - "gencash.use"
+      - "gencash.rank.svip"
+      - "gencash.fly.island"
+      - "gencash.autosell"
+  mvip:
+    prefix: "&b&lMVIP &f"
+    price-pln: 45.0
+    max-gens: 55
+    multiplier: 2.0
+    hoe-size: 5
+    permissions:
+      - "gencash.use"
+      - "gencash.rank.mvip"
+      - "gencash.fly.island"
+      - "gencash.autosell"
+  sponsor:
+    prefix: "&d&lSPONSOR &f"
+    price-pln: 80.0
+    max-gens: 100
+    multiplier: 3.0
+    hoe-size: 7
+    permissions:
+      - "gencash.use"
+      - "gencash.rank.sponsor"
+      - "gencash.fly.island"
+      - "gencash.autosell"
+  admin:
+    prefix: "&c&lADMIN &f"
+    price-pln: 999999.0
+    max-gens: 999
+    multiplier: 5.0
+    hoe-size: 7
+    permissions:
+      - "gencash.admin"
+      - "gencash.ban"
+      - "gencash.rangiadm"
+      - "gencash.use"
+
+# Generatory bloków (stawiasz blok, odradza się po ścięciu motyką / kilofem!)
+generators:
+  1:
+    name: "&7Generator Kamienia &8[Lv.1]"
+    block: STONE
+    drop: COBBLESTONE
+    price: 250.0
+    sell-value: 5.0
+    regen-ticks: 30
+    custom-model-data: 1001
+  2:
+    name: "&8Generator Węgla &8[Lv.2]"
+    block: COAL_ORE
+    drop: COAL
+    price: 1200.0
+    sell-value: 18.0
+    regen-ticks: 35
+    custom-model-data: 1002
+  3:
+    name: "&fGenerator Żelaza &8[Lv.3]"
+    block: IRON_ORE
+    drop: RAW_IRON
+    price: 5500.0
+    sell-value: 65.0
+    regen-ticks: 40
+    custom-model-data: 1003
+  4:
+    name: "&6Generator Złota &8[Lv.4]"
+    block: GOLD_ORE
+    drop: RAW_GOLD
+    price: 22000.0
+    sell-value: 210.0
+    regen-ticks: 45
+    custom-model-data: 1004
+  5:
+    name: "&bGenerator Diamentów &8[Lv.5]"
+    block: DIAMOND_ORE
+    drop: DIAMOND
+    price: 95000.0
+    sell-value: 850.0
+    regen-ticks: 50
+    custom-model-data: 1005
+  6:
+    name: "&aGenerator Szmaragdów &8[Lv.6]"
+    block: EMERALD_ORE
+    drop: EMERALD
+    price: 400000.0
+    sell-value: 3200.0
+    regen-ticks: 55
+    custom-model-data: 1006
+  7:
+    name: "&5Generator Netherytu &8[Lv.7]"
+    block: ANCIENT_DEBRIS
+    drop: NETHERITE_SCRAP
+    price: 1500000.0
+    sell-value: 12500.0
+    regen-ticks: 60
+    custom-model-data: 1007
+
+# Motyki do ścinania generatorów (CustomModelData pod TexturePack!)
+hoes:
+  1:
+    name: "&aMotyka Farmera &7(1x1)"
+    size: 1
+    multiplier: 1.0
+    price: 500.0
+    custom-model-data: 2001
+  3:
+    name: "&bMotyka Żniwiarza &7(3x3)"
+    size: 3
+    multiplier: 1.3
+    price: 15000.0
+    custom-model-data: 2003
+  5:
+    name: "&6Motyka Magnata &7(5x5)"
+    size: 5
+    multiplier: 1.75
+    price: 120000.0
+    custom-model-data: 2005
+  7:
+    name: "&d&lBOSKA MOTYKA GENCASH &7(7x7)"
+    size: 7
+    multiplier: 2.5
+    price: 850000.0
+    custom-model-data: 2007

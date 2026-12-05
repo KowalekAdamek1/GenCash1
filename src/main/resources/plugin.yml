@@ -1,0 +1,52 @@
+name: GenCashCore
+version: 2.0.0
+main: pl.gencash.core.GenCashPlugin
+api-version: '1.21'
+commands:
+  portfel:
+    description: Otwiera portfel, sklep za PLN i wymianę gotówki
+    aliases: [wallet, sklep, rangi]
+  is:
+    description: Zarządzanie wyspą / działką GenCash
+    aliases: [wyspa, dzialka]
+  generatory:
+    description: Sklep z generatorami i motykami
+    aliases: [gen, gens]
+  kasa:
+    description: Stan konta gotówki ($)
+    aliases: [money, bal, hajs]
+  pay:
+    description: Przelej gotówkę innemu graczowi
+  sellall:
+    description: Sprzedaj wszystkie surowce z generatorów
+    aliases: [sprzedaj]
+  podloz:
+    description: Podłóż nagrodę PLN lub $ pod blokiem (Admin)
+    permission: gencash.admin
+  ban:
+    description: Zbanuj gracza (Admin)
+    permission: gencash.ban
+  unban:
+    description: Odbanuj gracza (Admin)
+    permission: gencash.ban
+  rangiadm:
+    description: Zarządzaj rangami i uprawnieniami graczy (Admin)
+    permission: gencash.rangiadm
+  gencash:
+    description: Główna komenda administracyjna GenCash
+    permission: gencash.admin
+permissions:
+  gencash.admin:
+    default: op
+  gencash.ban:
+    default: op
+  gencash.rangiadm:
+    default: op
+  gencash.rank.vip:
+    default: false
+  gencash.rank.svip:
+    default: false
+  gencash.rank.mvip:
+    default: false
+  gencash.rank.sponsor:
+    default: false
